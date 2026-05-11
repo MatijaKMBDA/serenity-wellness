@@ -4,22 +4,20 @@ export default {
   theme: {
     extend: {
       colors: {
-        sage: {
-          50:  '#f4f8f5',
-          100: '#e6f0e9',
-          200: '#c9dfd0',
-          400: '#7db897',
-          600: '#4A8B6A',
-          800: '#1E4A34',
-          900: '#0D2219',
-        },
-        gold: '#C4973A',
-        cream: '#F5EDD8',
-        charcoal: '#1A1A1A',
+        warm:     '#f7f4f0',
+        stone:    '#edeae4',
+        ink:      '#1c1c1c',
+        mist:     '#7a7772',
+        dust:     '#b0aca5',
+        sage:     '#7b9178',
+        line:     '#e5e1db',
+        cream:    '#f9f7f4',
+        charcoal: '#1c1c1c',
       },
       fontFamily: {
-        serif: ['Cormorant Garamond', 'Georgia', 'serif'],
-        sans:  ['Inter', 'system-ui', 'sans-serif'],
+        serif:     ['Playfair Display', 'Georgia', 'serif'],
+        cormorant: ['Cormorant Garamond', 'Georgia', 'serif'],
+        sans:      ['Inter', 'system-ui', 'sans-serif'],
       },
       letterSpacing: {
         tighter: '-0.03em',

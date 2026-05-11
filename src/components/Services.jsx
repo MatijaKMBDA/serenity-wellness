@@ -1,3 +1,6 @@
+import { motion } from 'framer-motion'
+import { fadeInUp, zoomIn, stagger } from '../animations'
+
 const services = [
   {
     id: 1,
@@ -6,13 +9,7 @@ const services = [
     duration: '90 min',
     price: '€140',
     description: 'Volcanic basalt stones melt tension from deep tissue. A full-body reset grounded in heat and intention.',
-    icon: (
-      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-        <ellipse cx="14" cy="16" rx="10" ry="7" stroke="#C4973A" strokeWidth="1.2" />
-        <ellipse cx="14" cy="14" rx="6" ry="4" stroke="#C4973A" strokeWidth="1.2" opacity="0.5" />
-        <path d="M14 4 C14 4, 18 8, 14 12 C10 8, 14 4, 14 4Z" stroke="#C4973A" strokeWidth="1.2" fill="none" />
-      </svg>
-    ),
+    img: 'https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=800&h=600&fit=crop&q=80',
   },
   {
     id: 2,
@@ -21,14 +18,7 @@ const services = [
     duration: '60 min',
     price: '€95',
     description: 'Enzyme exfoliation, hyaluronic infusion, and jade cooling sculpt a visibly refreshed complexion.',
-    icon: (
-      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-        <circle cx="14" cy="14" r="9" stroke="#C4973A" strokeWidth="1.2" />
-        <path d="M10 14 Q14 18 18 14" stroke="#C4973A" strokeWidth="1.2" strokeLinecap="round" />
-        <circle cx="11" cy="11" r="1.5" fill="#C4973A" opacity="0.6" />
-        <circle cx="17" cy="11" r="1.5" fill="#C4973A" opacity="0.6" />
-      </svg>
-    ),
+    img: 'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&h=600&fit=crop&q=80',
   },
   {
     id: 3,
@@ -37,13 +27,7 @@ const services = [
     duration: '2 hr',
     price: '€260',
     description: 'Side-by-side massage and a private soak. Shared restoration for two.',
-    icon: (
-      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-        <circle cx="10" cy="10" r="4" stroke="#C4973A" strokeWidth="1.2" />
-        <circle cx="18" cy="10" r="4" stroke="#C4973A" strokeWidth="1.2" />
-        <path d="M6 22 Q10 18 14 20 Q18 18 22 22" stroke="#C4973A" strokeWidth="1.2" strokeLinecap="round" fill="none" />
-      </svg>
-    ),
+    img: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&h=600&fit=crop&q=80',
   },
   {
     id: 4,
@@ -52,15 +36,7 @@ const services = [
     duration: '45 min',
     price: '€75',
     description: 'Dead Sea mineral salts at body temperature. Weightlessness that silences the nervous system.',
-    icon: (
-      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-        <path d="M4 18 Q8 14 12 18 Q16 22 20 18 Q24 14 26 18" stroke="#C4973A" strokeWidth="1.2" strokeLinecap="round" fill="none" />
-        <path d="M4 14 Q8 10 12 14 Q16 18 20 14 Q24 10 26 14" stroke="#C4973A" strokeWidth="1.2" strokeLinecap="round" fill="none" opacity="0.4" />
-        <path d="M14 4 L14 10" stroke="#C4973A" strokeWidth="1.2" strokeLinecap="round" />
-        <path d="M10 6 L10 9" stroke="#C4973A" strokeWidth="1.2" strokeLinecap="round" opacity="0.5" />
-        <path d="M18 6 L18 9" stroke="#C4973A" strokeWidth="1.2" strokeLinecap="round" opacity="0.5" />
-      </svg>
-    ),
+    img: '/Aquality-Float-at-Starlite-Motel.jpg',
   },
   {
     id: 5,
@@ -69,16 +45,7 @@ const services = [
     duration: '50 min',
     price: '€85',
     description: 'Tibetan singing bowls and guided breath bring the mind to stillness. Pure frequency healing.',
-    icon: (
-      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-        <path d="M4 14 Q8 8 14 14 Q20 20 24 14" stroke="#C4973A" strokeWidth="1.2" strokeLinecap="round" fill="none" />
-        <circle cx="14" cy="14" r="2" fill="#C4973A" opacity="0.6" />
-        <path d="M14 6 L14 8" stroke="#C4973A" strokeWidth="1.2" strokeLinecap="round" opacity="0.4" />
-        <path d="M14 20 L14 22" stroke="#C4973A" strokeWidth="1.2" strokeLinecap="round" opacity="0.4" />
-        <path d="M6 14 L8 14" stroke="#C4973A" strokeWidth="1.2" strokeLinecap="round" opacity="0.4" />
-        <path d="M20 14 L22 14" stroke="#C4973A" strokeWidth="1.2" strokeLinecap="round" opacity="0.4" />
-      </svg>
-    ),
+    img: '/unnamed.webp',
   },
   {
     id: 6,
@@ -87,90 +54,114 @@ const services = [
     duration: '75 min',
     price: '€115',
     description: 'Targeted pressure and myofascial release for chronic tension, sports recovery, or postural correction.',
-    icon: (
-      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-        <path d="M8 20 C8 20, 10 10, 14 8 C18 6, 20 10, 20 14 C20 18, 16 22, 12 20" stroke="#C4973A" strokeWidth="1.2" strokeLinecap="round" fill="none" />
-        <circle cx="14" cy="10" r="2" stroke="#C4973A" strokeWidth="1.2" />
-      </svg>
-    ),
+    img: '/therapeutic-vs-deep-tissue-massage-which-is-right-for-you.jpg',
   },
 ]
 
 export default function Services() {
   return (
-    <section id="services" className="py-32 px-6" style={{ background: '#0A1810' }}>
+    <section id="services" className="py-32 px-8 bg-white">
       <div className="max-w-7xl mx-auto">
+
         {/* Header */}
-        <div className="text-center mb-20 reveal">
-          <div className="flex items-center justify-center gap-4 mb-6">
-            <div className="w-8 h-px bg-gold/40" />
-            <span className="text-gold/70 text-xs tracking-widest uppercase font-light" style={{ letterSpacing: '0.22em' }}>
+        <div className="mb-20 reveal">
+          <div className="flex items-center gap-4 mb-6">
+            <div className="w-8 h-px" style={{ background: 'rgba(28,28,28,0.2)' }} />
+            <span
+              className="text-xs tracking-widest uppercase font-light"
+              style={{ letterSpacing: '0.22em', color: '#7a7772' }}
+            >
               Our Offerings
             </span>
-            <div className="w-8 h-px bg-gold/40" />
           </div>
           <h2
-            className="font-serif font-light text-cream mb-5"
-            style={{ fontSize: 'clamp(2.2rem, 5vw, 3.8rem)', letterSpacing: '-0.02em' }}
+            className="font-serif font-light mb-6"
+            style={{ fontSize: 'clamp(2rem, 4.5vw, 3.5rem)', letterSpacing: '-0.02em', color: '#1c1c1c' }}
           >
             Curated Treatments
           </h2>
-          <p className="text-cream/50 font-light max-w-sm mx-auto text-base">
-            Each ritual is designed with intention. Every touch, a deliberate act of care.
+          <p className="text-sm font-light leading-relaxed max-w-2xl" style={{ color: '#7a7772', lineHeight: 1.9 }}>
+            Our treatment collection draws from the world's most restorative traditions — refined, curated, and
+            delivered with uncompromising precision. Whether you arrive carrying tension, fatigue, or simply the
+            weight of a full life, each ritual is designed to meet you exactly where you are.
           </p>
         </div>
 
-        {/* Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* Gallery grid — staggered entrance */}
+        <motion.div
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0"
+          style={{ border: '1px solid #e5e1db' }}
+          variants={stagger}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: false, margin: '-80px' }}
+        >
           {services.map((s, i) => (
-            <article
+            <motion.article
               key={s.id}
-              className={`reveal reveal-d${Math.min(i % 3 + 1, 4)} group p-8 flex flex-col gap-5 cursor-pointer transition-all duration-500`}
+              variants={fadeInUp}
+              className="group flex flex-col cursor-pointer"
               style={{
-                background: 'rgba(255,255,255,0.02)',
-                border: '1px solid rgba(196,151,58,0.1)',
-                borderRadius: 2,
-              }}
-              onMouseEnter={e => {
-                e.currentTarget.style.background = 'rgba(196,151,58,0.04)'
-                e.currentTarget.style.borderColor = 'rgba(196,151,58,0.28)'
-                e.currentTarget.style.boxShadow = '0 0 0 1px rgba(196,151,58,0.08)'
-              }}
-              onMouseLeave={e => {
-                e.currentTarget.style.background = 'rgba(255,255,255,0.02)'
-                e.currentTarget.style.borderColor = 'rgba(196,151,58,0.1)'
-                e.currentTarget.style.boxShadow = 'none'
+                borderRight:  (i + 1) % 3 !== 0 ? '1px solid #e5e1db' : 'none',
+                borderBottom: i < 3 ? '1px solid #e5e1db' : 'none',
               }}
             >
-              <div className="flex items-start justify-between">
-                <div>{s.icon}</div>
+              {/* Image with zoom-in reveal + hover scale */}
+              <div className="overflow-hidden aspect-[4/3]" style={{ position: 'relative' }}>
+                <motion.img
+                  src={s.img}
+                  alt={s.name}
+                  variants={zoomIn}
+                  whileHover={{ scale: 1.06, transition: { duration: 0.7, ease: [0.4, 0, 0.2, 1] } }}
+                  className="w-full h-full object-cover"
+                  loading="lazy"
+                  style={{ filter: 'saturate(0.88) brightness(0.97)' }}
+                />
+                <div style={{ position: 'absolute', inset: 0, background: 'rgba(123,145,120,0.04)', mixBlendMode: 'multiply' }} />
+              </div>
+
+              {/* Content */}
+              <div className="p-8 flex flex-col flex-1">
                 <span
-                  className="text-xs tracking-widest uppercase text-gold/50 font-light"
-                  style={{ letterSpacing: '0.18em' }}
+                  className="text-xs tracking-widest uppercase font-light mb-3"
+                  style={{ letterSpacing: '0.2em', color: '#7b9178' }}
                 >
                   {s.category}
                 </span>
+                <h3
+                  className="font-serif text-xl font-light mb-3"
+                  style={{ color: '#1c1c1c', lineHeight: 1.2 }}
+                >
+                  {s.name}
+                </h3>
+                <p
+                  className="text-sm font-light leading-relaxed flex-1"
+                  style={{ color: '#7a7772' }}
+                >
+                  {s.description}
+                </p>
+                <div
+                  className="flex items-center justify-between mt-6 pt-5"
+                  style={{ borderTop: '1px solid #e5e1db' }}
+                >
+                  <span className="text-xs font-light" style={{ color: '#b0aca5', letterSpacing: '0.06em' }}>
+                    {s.duration}
+                  </span>
+                  <span className="font-serif text-base font-light" style={{ color: '#1c1c1c' }}>
+                    {s.price}
+                  </span>
+                </div>
               </div>
-
-              <div>
-                <h3 className="font-serif text-xl text-cream font-light mb-2">{s.name}</h3>
-                <p className="text-cream/45 text-sm leading-relaxed font-light">{s.description}</p>
-              </div>
-
-              <div className="flex items-center justify-between mt-auto pt-4" style={{ borderTop: '1px solid rgba(196,151,58,0.1)' }}>
-                <span className="text-cream/40 text-xs font-light tracking-wide">{s.duration}</span>
-                <span className="text-gold font-light text-base">{s.price}</span>
-              </div>
-            </article>
+            </motion.article>
           ))}
-        </div>
+        </motion.div>
 
         {/* CTA */}
         <div className="text-center mt-16 reveal">
           <a
             href="#appointment"
-            className="btn-fill inline-block px-12 py-4 border border-gold/50 text-gold/70 hover:text-charcoal font-light tracking-widest uppercase text-xs transition-colors duration-400"
-            style={{ letterSpacing: '0.16em', minHeight: '52px', lineHeight: '52px', padding: '0 48px' }}
+            className="btn-ghost inline-flex items-center justify-center px-14 py-4 text-xs tracking-widest uppercase font-light"
+            style={{ letterSpacing: '0.18em', minHeight: '52px' }}
           >
             Book Any Treatment
           </a>

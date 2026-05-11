@@ -8,30 +8,21 @@
   html { scroll-behavior: smooth; }
 
   body {
-    background-color: #0D2219;
-    color: #F5EDD8;
+    background-color: #ffffff;
+    color: #1c1c1c;
     font-family: 'Inter', system-ui, sans-serif;
     overflow-x: hidden;
     line-height: 1.7;
-  }
-
-  body::after {
-    content: '';
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 9999;
-    opacity: 0.028;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+    font-weight: 300;
   }
 }
 
 @layer utilities {
   .reveal {
     opacity: 0;
-    transform: translateY(36px);
-    transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
-                transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    transform: translateY(28px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
   }
   .reveal.visible {
     opacity: 1;
@@ -42,19 +33,24 @@
   .reveal-d3 { transition-delay: 0.3s; }
   .reveal-d4 { transition-delay: 0.4s; }
 
-  .btn-fill {
+  .btn-ghost {
     position: relative;
     overflow: hidden;
     isolation: isolate;
+    background: transparent;
+    border: 0.5px solid rgba(28, 28, 28, 0.35);
+    color: #1c1c1c;
+    transition: color 0.5s cubic-bezier(0.4, 0, 0.2, 1);
   }
-  .btn-fill::before {
+  .btn-ghost::before {
     content: '';
     position: absolute;
     inset: 0;
-    background: #C4973A;
+    background: #1c1c1c;
     transform: translateX(-101%);
-    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
     z-index: -1;
   }
-  .btn-fill:hover::before { transform: translateX(0); }
+  .btn-ghost:hover { color: #f9f7f4; }
+  .btn-ghost:hover::before { transform: translateX(0); }
 }

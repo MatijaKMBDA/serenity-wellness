@@ -6,7 +6,8 @@ export default function useReveal() {
       (entries) => entries.forEach(e => {
         if (e.isIntersecting) {
           e.target.classList.add('visible')
-          observer.unobserve(e.target)
+        } else {
+          e.target.classList.remove('visible')
         }
       }),
       { threshold: 0.12 }
